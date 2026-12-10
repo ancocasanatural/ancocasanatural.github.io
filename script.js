@@ -1,11 +1,20 @@
 const carouselImages = [
-  'assets/images/originales/anco-07.jpg',
+  'assets/images/originales/anco-36.jpg',
   'assets/images/originales/anco-30.jpg',
-  'assets/images/originales/anco-18.jpg',
-  'assets/images/originales/anco-22.jpg',
-  'assets/images/originales/anco-25.jpg',
-  'assets/images/originales/anco-27.jpg',
-  'assets/images/originales/anco-36.jpg'
+  'assets/images/originales/anco-03.jpg',
+  'assets/images/originales/anco-33.jpg',
+  'assets/images/originales/anco-15.jpg',
+  'assets/images/originales/anco-11.jpg',
+  'assets/images/originales/anco-17.jpg',
+  'assets/images/originales/anco-07.jpg',
+  'assets/images/originales/anco-08.jpg',
+  'assets/images/originales/anco-31.jpg',
+  'assets/images/originales/anco-32.jpg',
+  'assets/images/originales/anco-04.jpg',
+  'assets/images/originales/anco-02.jpg',
+  'assets/images/originales/anco-05.jpg',
+  'assets/images/originales/anco-24.jpg',
+  'assets/images/originales/anco-10.jpg'
 ];
 
 const carouselImage = document.querySelector('.carousel-image');
